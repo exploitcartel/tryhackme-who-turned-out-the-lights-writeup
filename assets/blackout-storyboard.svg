@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" width="1000" height="720" role="img" aria-label="Three panels: a refused request with a lit bulb, an accepted request showing the control panel, and the blackout request with the bulb switched off">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e0c0a"/><stop offset="1" stop-color="#26201a"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd23f" stop-opacity="0.55"/><stop offset="1" stop-color="#ffd23f" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.06"/></pattern>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#6e6556" fill-opacity="0.10"/><line x1="0" y1="0" x2="0" y2="8" stroke="#6e6556" stroke-width="3" stroke-opacity="0.45"/></pattern>
+<clipPath id="all"><rect width="1000" height="720" rx="18"/></clipPath>
+<marker id="gd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffd23f"/></marker>
+<marker id="rd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff4057"/></marker>
+<marker id="ic" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9ad7ff"/></marker>
+<marker id="sg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9fe8a3"/></marker>
+<marker id="cp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ee7b30"/></marker>
+<marker id="mu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b9ad98"/></marker>
+</defs>
+<g clip-path="url(#all)">
+<rect width="1000" height="720" fill="url(#bg)"/><rect width="1000" height="720" fill="url(#dots)"/>
+<text x="40.0" y="50.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="800" fill="#fff4d6" fill-opacity="1" text-anchor="start">THREE REQUESTS: LOCKED, UNLOCKED, LIGHTS OUT</text>
+<text x="40.0" y="76.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="normal" fill="#b9ad98" fill-opacity="1" text-anchor="start">the same client, the same User-Agent, and the same panel in three states</text>
+<rect x="40.0" y="110.0" width="280.0" height="560.0" rx="12" fill="#16120e" fill-opacity="1" stroke="#ff4057" stroke-width="1.6" /><rect x="40.0" y="110.0" width="280.0" height="560.0" rx="12" fill="#ff4057" fill-opacity="0.05" />
+<circle cx="180.0" cy="176.0" r="78.0" fill="url(#glow)" fill-opacity="1"/><circle cx="180.0" cy="176.0" r="30.0" fill="#ffd23f" fill-opacity="0.95" stroke="#ffd23f" stroke-width="2.4"/><rect x="163.5" y="201.5" width="33.0" height="21.0" rx="3" fill="#5b5143" fill-opacity="1" /><rect x="168.0" y="221.0" width="24.0" height="10.5" rx="3" fill="#3d3529" fill-opacity="1" /><path d="M 169.5,197.0 L 169.5,173.0 L 175.5,182.0 L 180.0,173.0 L 184.5,182.0 L 190.5,173.0 L 190.5,197.0" fill="none" fill-opacity="1" stroke="#fff4d6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" ></path>
+<rect x="140.0" y="232.0" width="80.0" height="22.0" rx="11.0" fill="#ff4057" fill-opacity="1" /><text x="180.0" y="247.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11" font-weight="bold" fill="#0e0c0a" fill-opacity="1" text-anchor="middle">HTTP 401</text>
+<text x="180.0" y="280.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.8" font-weight="bold" fill="#ff4057" fill-opacity="1" text-anchor="middle">GET /admin  without credentials</text>
+<text x="180.0" y="298.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="normal" fill="#b9ad98" fill-opacity="1" text-anchor="middle">packets 55 and 59</text>
+<text x="56.0" y="332.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10" font-weight="bold" fill="#6e6556" fill-opacity="1" text-anchor="start">REQUEST</text>
+<text x="56.0" y="354.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="bold" fill="#ffd23f" fill-opacity="1" text-anchor="start">GET /admin HTTP/1.1</text>
+<text x="56.0" y="373.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">Host: 10.80.74.54</text>
+<text x="56.0" y="392.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">User-Agent: GET-Bandits/1.0</text>
+<line x1="56.0" y1="442.0" x2="304.0" y2="442.0" stroke="#6e6556" stroke-width="1.2" stroke-opacity="1" stroke-dasharray="4 4" stroke-linecap="round" />
+<text x="56.0" y="466.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10" font-weight="bold" fill="#6e6556" fill-opacity="1" text-anchor="start">RESPONSE</text>
+<text x="56.0" y="488.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="start">HTTP/1.1 401 UNAUTHORIZED</text>
+<text x="56.0" y="507.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">WWW-Authenticate: Basic</text>
+<text x="56.0" y="526.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">realm="Wareville Power Grid Admin"</text>
+<text x="56.0" y="545.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">Authentication required</text>
+<rect x="360.0" y="110.0" width="280.0" height="560.0" rx="12" fill="#16120e" fill-opacity="1" stroke="#ffd23f" stroke-width="1.6" /><rect x="360.0" y="110.0" width="280.0" height="560.0" rx="12" fill="#ffd23f" fill-opacity="0.05" />
+<circle cx="500.0" cy="176.0" r="78.0" fill="url(#glow)" fill-opacity="1"/><circle cx="500.0" cy="176.0" r="30.0" fill="#ffd23f" fill-opacity="0.95" stroke="#ffd23f" stroke-width="2.4"/><rect x="483.5" y="201.5" width="33.0" height="21.0" rx="3" fill="#5b5143" fill-opacity="1" /><rect x="488.0" y="221.0" width="24.0" height="10.5" rx="3" fill="#3d3529" fill-opacity="1" /><path d="M 489.5,197.0 L 489.5,173.0 L 495.5,182.0 L 500.0,173.0 L 504.5,182.0 L 510.5,173.0 L 510.5,197.0" fill="none" fill-opacity="1" stroke="#fff4d6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" ></path>
+<rect x="460.0" y="232.0" width="80.0" height="22.0" rx="11.0" fill="#9fe8a3" fill-opacity="1" /><text x="500.0" y="247.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11" font-weight="bold" fill="#0e0c0a" fill-opacity="1" text-anchor="middle">HTTP 200</text>
+<text x="500.0" y="280.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.8" font-weight="bold" fill="#ffd23f" fill-opacity="1" text-anchor="middle">GET /admin  with credentials</text>
+<text x="500.0" y="298.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="normal" fill="#b9ad98" fill-opacity="1" text-anchor="middle">packets 67 and 71</text>
+<text x="376.0" y="332.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10" font-weight="bold" fill="#6e6556" fill-opacity="1" text-anchor="start">REQUEST</text>
+<text x="376.0" y="354.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="bold" fill="#ffd23f" fill-opacity="1" text-anchor="start">GET /admin HTTP/1.1</text>
+<text x="376.0" y="373.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">Authorization: Basic</text>
+<text x="376.0" y="392.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">Z3JpZG9wczpibGFjazB1dA==</text>
+<text x="376.0" y="411.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">User-Agent: GET-Bandits/1.0</text>
+<line x1="376.0" y1="442.0" x2="624.0" y2="442.0" stroke="#6e6556" stroke-width="1.2" stroke-opacity="1" stroke-dasharray="4 4" stroke-linecap="round" />
+<text x="376.0" y="466.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10" font-weight="bold" fill="#6e6556" fill-opacity="1" text-anchor="start">RESPONSE</text>
+<text x="376.0" y="488.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="start">HTTP/1.1 200 OK</text>
+<text x="376.0" y="507.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">Grid Control Panel</text>
+<text x="376.0" y="526.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">Zone    Wareville Central</text>
+<text x="376.0" y="545.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">Status  ONLINE</text>
+<text x="376.0" y="564.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">[ Trigger Blackout ]</text>
+<rect x="680.0" y="110.0" width="280.0" height="560.0" rx="12" fill="#16120e" fill-opacity="1" stroke="#ff4057" stroke-width="1.6" /><rect x="680.0" y="110.0" width="280.0" height="560.0" rx="12" fill="#ff4057" fill-opacity="0.05" />
+<circle cx="820.0" cy="176.0" r="30.0" fill="#241e17" fill-opacity="1" stroke="#6e6556" stroke-width="2.4"/><rect x="803.5" y="201.5" width="33.0" height="21.0" rx="3" fill="#5b5143" fill-opacity="1" /><rect x="808.0" y="221.0" width="24.0" height="10.5" rx="3" fill="#3d3529" fill-opacity="1" /><path d="M 809.5,197.0 L 809.5,173.0 L 815.5,182.0 L 820.0,173.0 L 824.5,182.0 L 830.5,173.0 L 830.5,197.0" fill="none" fill-opacity="1" stroke="#6e6556" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" ></path>
+<rect x="780.0" y="232.0" width="80.0" height="22.0" rx="11.0" fill="#ff4057" fill-opacity="1" /><text x="820.0" y="247.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11" font-weight="bold" fill="#0e0c0a" fill-opacity="1" text-anchor="middle">HTTP 200</text>
+<text x="820.0" y="280.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.8" font-weight="bold" fill="#ff4057" fill-opacity="1" text-anchor="middle">POST /admin/blackout</text>
+<text x="820.0" y="298.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="normal" fill="#b9ad98" fill-opacity="1" text-anchor="middle">packets 79 and 83</text>
+<text x="696.0" y="332.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10" font-weight="bold" fill="#6e6556" fill-opacity="1" text-anchor="start">REQUEST</text>
+<text x="696.0" y="354.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="bold" fill="#ffd23f" fill-opacity="1" text-anchor="start">POST /admin/blackout HTTP/1.1</text>
+<text x="696.0" y="373.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">Authorization: Basic Z3Jp...</text>
+<text x="696.0" y="392.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">Content-Length: 24</text>
+<text x="696.0" y="411.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">zone=all&amp;action=shutdown</text>
+<line x1="696.0" y1="442.0" x2="944.0" y2="442.0" stroke="#6e6556" stroke-width="1.2" stroke-opacity="1" stroke-dasharray="4 4" stroke-linecap="round" />
+<text x="696.0" y="466.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10" font-weight="bold" fill="#6e6556" fill-opacity="1" text-anchor="start">RESPONSE</text>
+<text x="696.0" y="488.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="start">HTTP/1.1 200 OK</text>
+<text x="696.0" y="507.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="bold" fill="#ff4057" fill-opacity="1" text-anchor="start">Grid Shutdown Confirmed</text>
+<text x="696.0" y="526.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="normal" fill="#ff4057" fill-opacity="1" text-anchor="start">Zone: all</text>
+<text x="696.0" y="545.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="bold" fill="#ff4057" fill-opacity="1" text-anchor="start">Current status: OFFLINE</text>
+<line x1="322.0" y1="390.0" x2="358.0" y2="390.0" stroke="#b9ad98" stroke-width="2.4" stroke-opacity="0.9" stroke-dasharray="6 5" stroke-linecap="round" marker-end="url(#mu)"/>
+<line x1="642.0" y1="390.0" x2="678.0" y2="390.0" stroke="#b9ad98" stroke-width="2.4" stroke-opacity="0.9" stroke-dasharray="6 5" stroke-linecap="round" marker-end="url(#mu)"/>
+<line x1="56.0" y1="592.0" x2="264.0" y2="592.0" stroke="#6e6556" stroke-width="1.2" stroke-opacity="1" stroke-dasharray="4 4" stroke-linecap="round" />
+<line x1="376.0" y1="592.0" x2="584.0" y2="592.0" stroke="#6e6556" stroke-width="1.2" stroke-opacity="1" stroke-dasharray="4 4" stroke-linecap="round" />
+<line x1="696.0" y1="592.0" x2="904.0" y2="592.0" stroke="#6e6556" stroke-width="1.2" stroke-opacity="1" stroke-dasharray="4 4" stroke-linecap="round" />
+<circle cx="66.0" cy="622.0" r="8.0" fill="#6e6556" fill-opacity="1" stroke="#ff4057" stroke-width="2"/>
+<text x="86.0" y="618.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.2" font-weight="bold" fill="#ff4057" fill-opacity="1" text-anchor="start">refused without a password</text>
+<text x="86.0" y="638.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="normal" fill="#b9ad98" fill-opacity="1" text-anchor="start">the panel asks for Basic</text>
+<circle cx="386.0" cy="622.0" r="8.0" fill="#9fe8a3" fill-opacity="1"/>
+<text x="406.0" y="618.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.2" font-weight="bold" fill="#9fe8a3" fill-opacity="1" text-anchor="start">status LED: ONLINE</text>
+<text x="406.0" y="638.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="normal" fill="#b9ad98" fill-opacity="1" text-anchor="start">the form posts zone=all</text>
+<circle cx="706.0" cy="622.0" r="8.0" fill="#ff4057" fill-opacity="1"/>
+<text x="726.0" y="618.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.2" font-weight="bold" fill="#ff4057" fill-opacity="1" text-anchor="start">status LED: OFFLINE</text>
+<text x="726.0" y="638.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="normal" fill="#b9ad98" fill-opacity="1" text-anchor="start">no exploit, just the admin form</text>
+</g>
+</svg>

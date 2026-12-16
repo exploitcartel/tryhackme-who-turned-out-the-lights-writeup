@@ -1,0 +1,264 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" role="img" aria-label="Two rows of base64 groups, each group of four characters decoding into three coloured bytes of user colon password">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e0c0a"/><stop offset="1" stop-color="#26201a"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd23f" stop-opacity="0.55"/><stop offset="1" stop-color="#ffd23f" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.06"/></pattern>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#6e6556" fill-opacity="0.10"/><line x1="0" y1="0" x2="0" y2="8" stroke="#6e6556" stroke-width="3" stroke-opacity="0.45"/></pattern>
+<clipPath id="all"><rect width="1000" height="640" rx="18"/></clipPath>
+<marker id="gd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffd23f"/></marker>
+<marker id="rd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff4057"/></marker>
+<marker id="ic" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9ad7ff"/></marker>
+<marker id="sg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9fe8a3"/></marker>
+<marker id="cp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ee7b30"/></marker>
+<marker id="mu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b9ad98"/></marker>
+</defs>
+<g clip-path="url(#all)">
+<rect width="1000" height="640" fill="url(#bg)"/><rect width="1000" height="640" fill="url(#dots)"/>
+<text x="40.0" y="50.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="800" fill="#fff4d6" fill-opacity="1" text-anchor="start">BASE64 IS NOT ENCRYPTION: FOUR CHARACTERS IN, THREE BYTES OUT</text>
+<text x="40.0" y="76.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="normal" fill="#b9ad98" fill-opacity="1" text-anchor="start">the Authorization: Basic header hides nothing from anyone who can see the packet</text>
+<text x="40.0" y="116.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="start">training.pcapng  /login  (accepted request)</text>
+<rect x="52.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="65.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">d</text>
+<rect x="82.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="95.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">G</text>
+<rect x="112.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="125.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">9</text>
+<rect x="142.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="155.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">3</text>
+<line x1="112.0" y1="170.0" x2="112.0" y2="198.0" stroke="#b9ad98" stroke-width="1.6" stroke-opacity="0.9" stroke-dasharray="4 4" stroke-linecap="round" marker-end="url(#mu)"/>
+<rect x="67.0" y="204.0" width="27.0" height="30.0" rx="5" fill="#9ad7ff" fill-opacity="0.18" />
+<rect x="67.0" y="204.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#9ad7ff" stroke-width="1.4" />
+<text x="80.5" y="225.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#9ad7ff" fill-opacity="1" text-anchor="middle">t</text>
+<rect x="97.0" y="204.0" width="27.0" height="30.0" rx="5" fill="#9ad7ff" fill-opacity="0.18" />
+<rect x="97.0" y="204.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#9ad7ff" stroke-width="1.4" />
+<text x="110.5" y="225.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#9ad7ff" fill-opacity="1" text-anchor="middle">o</text>
+<rect x="127.0" y="204.0" width="27.0" height="30.0" rx="5" fill="#9ad7ff" fill-opacity="0.18" />
+<rect x="127.0" y="204.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#9ad7ff" stroke-width="1.4" />
+<text x="140.5" y="225.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#9ad7ff" fill-opacity="1" text-anchor="middle">w</text>
+<rect x="180.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="193.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">b</text>
+<rect x="210.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="223.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">m</text>
+<rect x="240.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="253.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">h</text>
+<rect x="270.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="283.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">h</text>
+<line x1="240.0" y1="170.0" x2="240.0" y2="198.0" stroke="#b9ad98" stroke-width="1.6" stroke-opacity="0.9" stroke-dasharray="4 4" stroke-linecap="round" marker-end="url(#mu)"/>
+<rect x="195.0" y="204.0" width="27.0" height="30.0" rx="5" fill="#9ad7ff" fill-opacity="0.18" />
+<rect x="195.0" y="204.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#9ad7ff" stroke-width="1.4" />
+<text x="208.5" y="225.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#9ad7ff" fill-opacity="1" text-anchor="middle">n</text>
+<rect x="225.0" y="204.0" width="27.0" height="30.0" rx="5" fill="#9ad7ff" fill-opacity="0.18" />
+<rect x="225.0" y="204.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#9ad7ff" stroke-width="1.4" />
+<text x="238.5" y="225.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#9ad7ff" fill-opacity="1" text-anchor="middle">h</text>
+<rect x="255.0" y="204.0" width="27.0" height="30.0" rx="5" fill="#9ad7ff" fill-opacity="0.18" />
+<rect x="255.0" y="204.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#9ad7ff" stroke-width="1.4" />
+<text x="268.5" y="225.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#9ad7ff" fill-opacity="1" text-anchor="middle">a</text>
+<rect x="308.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="321.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">b</text>
+<rect x="338.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="351.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">G</text>
+<rect x="368.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="381.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">w</text>
+<rect x="398.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="411.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">6</text>
+<line x1="368.0" y1="170.0" x2="368.0" y2="198.0" stroke="#b9ad98" stroke-width="1.6" stroke-opacity="0.9" stroke-dasharray="4 4" stroke-linecap="round" marker-end="url(#mu)"/>
+<rect x="323.0" y="204.0" width="27.0" height="30.0" rx="5" fill="#9ad7ff" fill-opacity="0.18" />
+<rect x="323.0" y="204.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#9ad7ff" stroke-width="1.4" />
+<text x="336.5" y="225.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#9ad7ff" fill-opacity="1" text-anchor="middle">l</text>
+<rect x="353.0" y="204.0" width="27.0" height="30.0" rx="5" fill="#9ad7ff" fill-opacity="0.18" />
+<rect x="353.0" y="204.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#9ad7ff" stroke-width="1.4" />
+<text x="366.5" y="225.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#9ad7ff" fill-opacity="1" text-anchor="middle">l</text>
+<rect x="383.0" y="204.0" width="27.0" height="30.0" rx="5" fill="#ffd23f" fill-opacity="0.18" />
+<rect x="383.0" y="204.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ffd23f" stroke-width="1.4" />
+<text x="396.5" y="225.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ffd23f" fill-opacity="1" text-anchor="middle">:</text>
+<rect x="436.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="449.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">Z</text>
+<rect x="466.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="479.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">2</text>
+<rect x="496.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="509.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">l</text>
+<rect x="526.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="539.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">u</text>
+<line x1="496.0" y1="170.0" x2="496.0" y2="198.0" stroke="#b9ad98" stroke-width="1.6" stroke-opacity="0.9" stroke-dasharray="4 4" stroke-linecap="round" marker-end="url(#mu)"/>
+<rect x="451.0" y="204.0" width="27.0" height="30.0" rx="5" fill="#ee7b30" fill-opacity="0.18" />
+<rect x="451.0" y="204.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ee7b30" stroke-width="1.4" />
+<text x="464.5" y="225.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ee7b30" fill-opacity="1" text-anchor="middle">g</text>
+<rect x="481.0" y="204.0" width="27.0" height="30.0" rx="5" fill="#ee7b30" fill-opacity="0.18" />
+<rect x="481.0" y="204.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ee7b30" stroke-width="1.4" />
+<text x="494.5" y="225.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ee7b30" fill-opacity="1" text-anchor="middle">i</text>
+<rect x="511.0" y="204.0" width="27.0" height="30.0" rx="5" fill="#ee7b30" fill-opacity="0.18" />
+<rect x="511.0" y="204.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ee7b30" stroke-width="1.4" />
+<text x="524.5" y="225.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ee7b30" fill-opacity="1" text-anchor="middle">n</text>
+<rect x="564.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="577.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">Z</text>
+<rect x="594.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="607.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">2</text>
+<rect x="624.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="637.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">V</text>
+<rect x="654.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="667.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">y</text>
+<line x1="624.0" y1="170.0" x2="624.0" y2="198.0" stroke="#b9ad98" stroke-width="1.6" stroke-opacity="0.9" stroke-dasharray="4 4" stroke-linecap="round" marker-end="url(#mu)"/>
+<rect x="579.0" y="204.0" width="27.0" height="30.0" rx="5" fill="#ee7b30" fill-opacity="0.18" />
+<rect x="579.0" y="204.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ee7b30" stroke-width="1.4" />
+<text x="592.5" y="225.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ee7b30" fill-opacity="1" text-anchor="middle">g</text>
+<rect x="609.0" y="204.0" width="27.0" height="30.0" rx="5" fill="#ee7b30" fill-opacity="0.18" />
+<rect x="609.0" y="204.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ee7b30" stroke-width="1.4" />
+<text x="622.5" y="225.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ee7b30" fill-opacity="1" text-anchor="middle">e</text>
+<rect x="639.0" y="204.0" width="27.0" height="30.0" rx="5" fill="#ee7b30" fill-opacity="0.18" />
+<rect x="639.0" y="204.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ee7b30" stroke-width="1.4" />
+<text x="652.5" y="225.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ee7b30" fill-opacity="1" text-anchor="middle">r</text>
+<rect x="692.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="705.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">Y</text>
+<rect x="722.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="735.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">n</text>
+<rect x="752.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="765.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">J</text>
+<rect x="782.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="795.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">l</text>
+<line x1="752.0" y1="170.0" x2="752.0" y2="198.0" stroke="#b9ad98" stroke-width="1.6" stroke-opacity="0.9" stroke-dasharray="4 4" stroke-linecap="round" marker-end="url(#mu)"/>
+<rect x="707.0" y="204.0" width="27.0" height="30.0" rx="5" fill="#ee7b30" fill-opacity="0.18" />
+<rect x="707.0" y="204.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ee7b30" stroke-width="1.4" />
+<text x="720.5" y="225.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ee7b30" fill-opacity="1" text-anchor="middle">b</text>
+<rect x="737.0" y="204.0" width="27.0" height="30.0" rx="5" fill="#ee7b30" fill-opacity="0.18" />
+<rect x="737.0" y="204.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ee7b30" stroke-width="1.4" />
+<text x="750.5" y="225.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ee7b30" fill-opacity="1" text-anchor="middle">r</text>
+<rect x="767.0" y="204.0" width="27.0" height="30.0" rx="5" fill="#ee7b30" fill-opacity="0.18" />
+<rect x="767.0" y="204.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ee7b30" stroke-width="1.4" />
+<text x="780.5" y="225.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ee7b30" fill-opacity="1" text-anchor="middle">e</text>
+<rect x="820.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="833.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">Y</text>
+<rect x="850.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="863.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">W</text>
+<rect x="880.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="893.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">Q</text>
+<rect x="910.0" y="136.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="923.5" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#6e6556" fill-opacity="1" text-anchor="middle">=</text>
+<line x1="880.0" y1="170.0" x2="880.0" y2="198.0" stroke="#b9ad98" stroke-width="1.6" stroke-opacity="0.9" stroke-dasharray="4 4" stroke-linecap="round" marker-end="url(#mu)"/>
+<rect x="850.0" y="204.0" width="27.0" height="30.0" rx="5" fill="#ee7b30" fill-opacity="0.18" />
+<rect x="850.0" y="204.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ee7b30" stroke-width="1.4" />
+<text x="863.5" y="225.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ee7b30" fill-opacity="1" text-anchor="middle">a</text>
+<rect x="880.0" y="204.0" width="27.0" height="30.0" rx="5" fill="#ee7b30" fill-opacity="0.18" />
+<rect x="880.0" y="204.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ee7b30" stroke-width="1.4" />
+<text x="893.5" y="225.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ee7b30" fill-opacity="1" text-anchor="middle">d</text>
+<text x="40.0" y="256.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.3" font-weight="normal" fill="#b9ad98" fill-opacity="1" text-anchor="start">dG93bmhhbGw6Z2luZ2VyYnJlYWQ=  -&gt;  townhall:gingerbread    (28 characters in, 20 bytes out, as in CyberChef)</text>
+<text x="40.0" y="316.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="start">blackout.pcapng  /admin  (the successful request)</text>
+<rect x="116.0" y="336.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="129.5" y="357.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">Z</text>
+<rect x="146.0" y="336.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="159.5" y="357.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">3</text>
+<rect x="176.0" y="336.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="189.5" y="357.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">J</text>
+<rect x="206.0" y="336.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="219.5" y="357.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">p</text>
+<line x1="176.0" y1="370.0" x2="176.0" y2="398.0" stroke="#b9ad98" stroke-width="1.6" stroke-opacity="0.9" stroke-dasharray="4 4" stroke-linecap="round" marker-end="url(#mu)"/>
+<rect x="131.0" y="404.0" width="27.0" height="30.0" rx="5" fill="#ff4057" fill-opacity="0.18" />
+<rect x="131.0" y="404.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ff4057" stroke-width="1.4" />
+<text x="144.5" y="425.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ff4057" fill-opacity="1" text-anchor="middle">g</text>
+<rect x="161.0" y="404.0" width="27.0" height="30.0" rx="5" fill="#ff4057" fill-opacity="0.18" />
+<rect x="161.0" y="404.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ff4057" stroke-width="1.4" />
+<text x="174.5" y="425.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ff4057" fill-opacity="1" text-anchor="middle">r</text>
+<rect x="191.0" y="404.0" width="27.0" height="30.0" rx="5" fill="#ff4057" fill-opacity="0.18" />
+<rect x="191.0" y="404.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ff4057" stroke-width="1.4" />
+<text x="204.5" y="425.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ff4057" fill-opacity="1" text-anchor="middle">i</text>
+<rect x="244.0" y="336.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="257.5" y="357.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">Z</text>
+<rect x="274.0" y="336.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="287.5" y="357.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">G</text>
+<rect x="304.0" y="336.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="317.5" y="357.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">9</text>
+<rect x="334.0" y="336.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="347.5" y="357.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">w</text>
+<line x1="304.0" y1="370.0" x2="304.0" y2="398.0" stroke="#b9ad98" stroke-width="1.6" stroke-opacity="0.9" stroke-dasharray="4 4" stroke-linecap="round" marker-end="url(#mu)"/>
+<rect x="259.0" y="404.0" width="27.0" height="30.0" rx="5" fill="#ff4057" fill-opacity="0.18" />
+<rect x="259.0" y="404.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ff4057" stroke-width="1.4" />
+<text x="272.5" y="425.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ff4057" fill-opacity="1" text-anchor="middle">d</text>
+<rect x="289.0" y="404.0" width="27.0" height="30.0" rx="5" fill="#ff4057" fill-opacity="0.18" />
+<rect x="289.0" y="404.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ff4057" stroke-width="1.4" />
+<text x="302.5" y="425.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ff4057" fill-opacity="1" text-anchor="middle">o</text>
+<rect x="319.0" y="404.0" width="27.0" height="30.0" rx="5" fill="#ff4057" fill-opacity="0.18" />
+<rect x="319.0" y="404.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ff4057" stroke-width="1.4" />
+<text x="332.5" y="425.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ff4057" fill-opacity="1" text-anchor="middle">p</text>
+<rect x="372.0" y="336.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="385.5" y="357.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">c</text>
+<rect x="402.0" y="336.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="415.5" y="357.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">z</text>
+<rect x="432.0" y="336.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="445.5" y="357.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">p</text>
+<rect x="462.0" y="336.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="475.5" y="357.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">i</text>
+<line x1="432.0" y1="370.0" x2="432.0" y2="398.0" stroke="#b9ad98" stroke-width="1.6" stroke-opacity="0.9" stroke-dasharray="4 4" stroke-linecap="round" marker-end="url(#mu)"/>
+<rect x="387.0" y="404.0" width="27.0" height="30.0" rx="5" fill="#ff4057" fill-opacity="0.18" />
+<rect x="387.0" y="404.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ff4057" stroke-width="1.4" />
+<text x="400.5" y="425.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ff4057" fill-opacity="1" text-anchor="middle">s</text>
+<rect x="417.0" y="404.0" width="27.0" height="30.0" rx="5" fill="#ffd23f" fill-opacity="0.18" />
+<rect x="417.0" y="404.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ffd23f" stroke-width="1.4" />
+<text x="430.5" y="425.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ffd23f" fill-opacity="1" text-anchor="middle">:</text>
+<rect x="447.0" y="404.0" width="27.0" height="30.0" rx="5" fill="#ee7b30" fill-opacity="0.18" />
+<rect x="447.0" y="404.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ee7b30" stroke-width="1.4" />
+<text x="460.5" y="425.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ee7b30" fill-opacity="1" text-anchor="middle">b</text>
+<rect x="500.0" y="336.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="513.5" y="357.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">b</text>
+<rect x="530.0" y="336.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="543.5" y="357.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">G</text>
+<rect x="560.0" y="336.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="573.5" y="357.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">F</text>
+<rect x="590.0" y="336.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="603.5" y="357.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">j</text>
+<line x1="560.0" y1="370.0" x2="560.0" y2="398.0" stroke="#b9ad98" stroke-width="1.6" stroke-opacity="0.9" stroke-dasharray="4 4" stroke-linecap="round" marker-end="url(#mu)"/>
+<rect x="515.0" y="404.0" width="27.0" height="30.0" rx="5" fill="#ee7b30" fill-opacity="0.18" />
+<rect x="515.0" y="404.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ee7b30" stroke-width="1.4" />
+<text x="528.5" y="425.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ee7b30" fill-opacity="1" text-anchor="middle">l</text>
+<rect x="545.0" y="404.0" width="27.0" height="30.0" rx="5" fill="#ee7b30" fill-opacity="0.18" />
+<rect x="545.0" y="404.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ee7b30" stroke-width="1.4" />
+<text x="558.5" y="425.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ee7b30" fill-opacity="1" text-anchor="middle">a</text>
+<rect x="575.0" y="404.0" width="27.0" height="30.0" rx="5" fill="#ee7b30" fill-opacity="0.18" />
+<rect x="575.0" y="404.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ee7b30" stroke-width="1.4" />
+<text x="588.5" y="425.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ee7b30" fill-opacity="1" text-anchor="middle">c</text>
+<rect x="628.0" y="336.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="641.5" y="357.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">a</text>
+<rect x="658.0" y="336.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="671.5" y="357.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">z</text>
+<rect x="688.0" y="336.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="701.5" y="357.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">B</text>
+<rect x="718.0" y="336.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="731.5" y="357.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">1</text>
+<line x1="688.0" y1="370.0" x2="688.0" y2="398.0" stroke="#b9ad98" stroke-width="1.6" stroke-opacity="0.9" stroke-dasharray="4 4" stroke-linecap="round" marker-end="url(#mu)"/>
+<rect x="643.0" y="404.0" width="27.0" height="30.0" rx="5" fill="#ee7b30" fill-opacity="0.18" />
+<rect x="643.0" y="404.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ee7b30" stroke-width="1.4" />
+<text x="656.5" y="425.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ee7b30" fill-opacity="1" text-anchor="middle">k</text>
+<rect x="673.0" y="404.0" width="27.0" height="30.0" rx="5" fill="#ee7b30" fill-opacity="0.18" />
+<rect x="673.0" y="404.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ee7b30" stroke-width="1.4" />
+<text x="686.5" y="425.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ee7b30" fill-opacity="1" text-anchor="middle">0</text>
+<rect x="703.0" y="404.0" width="27.0" height="30.0" rx="5" fill="#ee7b30" fill-opacity="0.18" />
+<rect x="703.0" y="404.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ee7b30" stroke-width="1.4" />
+<text x="716.5" y="425.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ee7b30" fill-opacity="1" text-anchor="middle">u</text>
+<rect x="756.0" y="336.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="769.5" y="357.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">d</text>
+<rect x="786.0" y="336.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="799.5" y="357.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="middle">A</text>
+<rect x="816.0" y="336.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="829.5" y="357.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#6e6556" fill-opacity="1" text-anchor="middle">=</text>
+<rect x="846.0" y="336.0" width="27.0" height="30.0" rx="5" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.2" />
+<text x="859.5" y="357.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#6e6556" fill-opacity="1" text-anchor="middle">=</text>
+<line x1="816.0" y1="370.0" x2="816.0" y2="398.0" stroke="#b9ad98" stroke-width="1.6" stroke-opacity="0.9" stroke-dasharray="4 4" stroke-linecap="round" marker-end="url(#mu)"/>
+<rect x="801.0" y="404.0" width="27.0" height="30.0" rx="5" fill="#ee7b30" fill-opacity="0.18" />
+<rect x="801.0" y="404.0" width="27.0" height="30.0" rx="5" fill="none" fill-opacity="1" stroke="#ee7b30" stroke-width="1.4" />
+<text x="814.5" y="425.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ee7b30" fill-opacity="1" text-anchor="middle">t</text>
+<text x="40.0" y="456.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.3" font-weight="normal" fill="#b9ad98" fill-opacity="1" text-anchor="start">Authorization: Basic Z3JpZG9wczpibGFjazB1dA==  -&gt;  gridops:black0ut    (16 bytes: the Basic Credentials tab)</text>
+<rect x="40.0" y="496.0" width="16.0" height="16.0" rx="4" fill="#9ad7ff" fill-opacity="0.3" />
+<rect x="40.0" y="496.0" width="16.0" height="16.0" rx="4" fill="none" fill-opacity="1" stroke="#9ad7ff" stroke-width="1.4" />
+<text x="64.0" y="509.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="normal" fill="#b9ad98" fill-opacity="1" text-anchor="start">user (training)</text>
+<rect x="200.0" y="496.0" width="16.0" height="16.0" rx="4" fill="#ff4057" fill-opacity="0.3" />
+<rect x="200.0" y="496.0" width="16.0" height="16.0" rx="4" fill="none" fill-opacity="1" stroke="#ff4057" stroke-width="1.4" />
+<text x="224.0" y="509.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="normal" fill="#b9ad98" fill-opacity="1" text-anchor="start">user (attacker)</text>
+<rect x="360.0" y="496.0" width="16.0" height="16.0" rx="4" fill="#ffd23f" fill-opacity="0.3" />
+<rect x="360.0" y="496.0" width="16.0" height="16.0" rx="4" fill="none" fill-opacity="1" stroke="#ffd23f" stroke-width="1.4" />
+<text x="384.0" y="509.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="normal" fill="#b9ad98" fill-opacity="1" text-anchor="start">the colon</text>
+<rect x="500.0" y="496.0" width="16.0" height="16.0" rx="4" fill="#ee7b30" fill-opacity="0.3" />
+<rect x="500.0" y="496.0" width="16.0" height="16.0" rx="4" fill="none" fill-opacity="1" stroke="#ee7b30" stroke-width="1.4" />
+<text x="524.0" y="509.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="normal" fill="#b9ad98" fill-opacity="1" text-anchor="start">password</text>
+<rect x="40.0" y="534.0" width="920.0" height="70.0" rx="12" fill="#16120e" fill-opacity="1" stroke="#ffd23f" stroke-width="1.5" />
+<text x="58.0" y="562.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="bold" fill="#ffd23f" fill-opacity="1" text-anchor="start">no key and no secret are involved: one From Base64 step turns the header into user:password</text>
+<text x="58.0" y="584.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12" font-weight="normal" fill="#b9ad98" fill-opacity="1" text-anchor="start">over plain HTTP the header travels in the open, which is why the same tool finds both logins</text>
+</g>
+</svg>

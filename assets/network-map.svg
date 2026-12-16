@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" width="1000" height="720" role="img" aria-label="Three groups of hosts on the left, a sieve labelled with the attacker User-Agent in the middle, and two groups kept on the right">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e0c0a"/><stop offset="1" stop-color="#26201a"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd23f" stop-opacity="0.55"/><stop offset="1" stop-color="#ffd23f" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.06"/></pattern>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#6e6556" fill-opacity="0.10"/><line x1="0" y1="0" x2="0" y2="8" stroke="#6e6556" stroke-width="3" stroke-opacity="0.45"/></pattern>
+<clipPath id="all"><rect width="1000" height="720" rx="18"/></clipPath>
+<marker id="gd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffd23f"/></marker>
+<marker id="rd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff4057"/></marker>
+<marker id="ic" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9ad7ff"/></marker>
+<marker id="sg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9fe8a3"/></marker>
+<marker id="cp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ee7b30"/></marker>
+<marker id="mu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b9ad98"/></marker>
+</defs>
+<g clip-path="url(#all)">
+<rect width="1000" height="720" fill="url(#bg)"/><rect width="1000" height="720" fill="url(#dots)"/>
+<text x="40.0" y="50.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="800" fill="#fff4d6" fill-opacity="1" text-anchor="start">THE USER-AGENT IS A SIEVE</text>
+<text x="40.0" y="76.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="normal" fill="#b9ad98" fill-opacity="1" text-anchor="start">three groups of hosts talk plain HTTP, and only two of them carry the attacker signature</text>
+<rect x="470.0" y="104.0" width="60.0" height="556.0" rx="14" fill="#16120e" fill-opacity="1" stroke="#ffd23f" stroke-width="2" />
+<circle cx="488.0" cy="124.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="500.0" cy="124.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="512.0" cy="124.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="488.0" cy="160.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="500.0" cy="160.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="512.0" cy="160.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="488.0" cy="196.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="500.0" cy="196.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="512.0" cy="196.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="488.0" cy="232.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="500.0" cy="232.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="512.0" cy="232.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="488.0" cy="268.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="500.0" cy="268.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="512.0" cy="268.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="488.0" cy="304.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="500.0" cy="304.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="512.0" cy="304.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="488.0" cy="340.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="500.0" cy="340.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="512.0" cy="340.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="488.0" cy="376.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="500.0" cy="376.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="512.0" cy="376.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="488.0" cy="412.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="500.0" cy="412.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="512.0" cy="412.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="488.0" cy="448.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="500.0" cy="448.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="512.0" cy="448.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="488.0" cy="484.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="500.0" cy="484.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="512.0" cy="484.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="488.0" cy="520.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="500.0" cy="520.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="512.0" cy="520.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="488.0" cy="556.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="500.0" cy="556.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="512.0" cy="556.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="488.0" cy="592.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="500.0" cy="592.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="512.0" cy="592.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="488.0" cy="628.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="500.0" cy="628.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<circle cx="512.0" cy="628.0" r="4.6" fill="#0e0c0a" fill-opacity="1" stroke="#ffd23f" stroke-width="1"/>
+<text x="500.0" y="96.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="bold" fill="#ffd23f" fill-opacity="1" text-anchor="middle">GET-Bandits/1.0</text>
+<rect x="40.0" y="116.0" width="340.0" height="150.0" rx="12" fill="#16120e" fill-opacity="1" stroke="#b9ad98" stroke-width="1.6" /><rect x="40.0" y="116.0" width="340.0" height="150.0" rx="12" fill="#b9ad98" fill-opacity="0.06" />
+<text x="58.0" y="144.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13" font-weight="bold" fill="#b9ad98" fill-opacity="1" text-anchor="start">HEALTH CHECKS</text>
+<text x="58.0" y="170.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.4" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">10.10.44.20 / .21 / .23</text>
+<text x="58.0" y="189.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.4" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">-&gt;  198.51.100.45</text>
+<text x="58.0" y="208.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.4" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">GET /  -&gt;  200 OK  (185 B)</text>
+<text x="58.0" y="227.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.4" font-weight="normal" fill="#b9ad98" fill-opacity="1" text-anchor="start">User-Agent: Mozilla/5.0 (Windows NT</text>
+<text x="58.0" y="246.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.4" font-weight="normal" fill="#b9ad98" fill-opacity="1" text-anchor="start">10.0; Win64; x64) AppleWebKit/537.36</text>
+<line x1="382.0" y1="191.0" x2="440.0" y2="191.0" stroke="#6e6556" stroke-width="3" stroke-opacity="0.8" stroke-dasharray="7 5" stroke-linecap="round" />
+<line x1="446.0" y1="180.0" x2="462.0" y2="202.0" stroke="#ff4057" stroke-width="3.2" stroke-opacity="1" stroke-linecap="round" />
+<line x1="462.0" y1="180.0" x2="446.0" y2="202.0" stroke="#ff4057" stroke-width="3.2" stroke-opacity="1" stroke-linecap="round" />
+<rect x="620.0" y="116.0" width="340.0" height="150.0" rx="12" fill="#16120e" fill-opacity="1" stroke="#6e6556" stroke-width="1.6" />
+<rect x="620.0" y="116.0" width="340.0" height="150.0" rx="12" fill="url(#hatch)" fill-opacity="0.7" />
+<text x="638.0" y="146.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13" font-weight="bold" fill="#b9ad98" fill-opacity="1" text-anchor="start">DROPPED</text>
+<text x="638.0" y="178.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">a browser-style User-Agent:</text>
+<text x="638.0" y="202.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">the background noise of the network</text>
+<rect x="40.0" y="306.0" width="340.0" height="150.0" rx="12" fill="#16120e" fill-opacity="1" stroke="#ff4057" stroke-width="1.6" /><rect x="40.0" y="306.0" width="340.0" height="150.0" rx="12" fill="#ff4057" fill-opacity="0.06" />
+<text x="58.0" y="334.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13" font-weight="bold" fill="#ff4057" fill-opacity="1" text-anchor="start">THE ATTACK</text>
+<text x="58.0" y="360.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.4" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">10.80.106.200</text>
+<text x="58.0" y="379.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.4" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">-&gt;  10.80.74.54  (Power Grid admin)</text>
+<text x="58.0" y="398.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.4" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">GET /, GET /admin (401, then 200)</text>
+<text x="58.0" y="417.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.4" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">POST /admin/blackout</text>
+<text x="58.0" y="436.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.4" font-weight="bold" fill="#b9ad98" fill-opacity="1" text-anchor="start">User-Agent: GET-Bandits/1.0</text>
+<line x1="382.0" y1="381.0" x2="466.0" y2="381.0" stroke="#ff4057" stroke-width="3" stroke-opacity="1" stroke-dasharray="7 5" stroke-linecap="round" marker-end="url(#rd)"/>
+<line x1="534.0" y1="381.0" x2="616.0" y2="381.0" stroke="#ff4057" stroke-width="3" stroke-opacity="1" stroke-dasharray="7 5" stroke-linecap="round" marker-end="url(#rd)"/>
+<rect x="620.0" y="306.0" width="340.0" height="150.0" rx="12" fill="#16120e" fill-opacity="1" stroke="#ff4057" stroke-width="1.6" /><rect x="620.0" y="306.0" width="340.0" height="150.0" rx="12" fill="#ff4057" fill-opacity="0.1" />
+<text x="638.0" y="336.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13" font-weight="bold" fill="#ff4057" fill-opacity="1" text-anchor="start">KEPT: THE ADMIN PANEL</text>
+<text x="638.0" y="368.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">/admin answered 401, then 200</text>
+<text x="638.0" y="392.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">POST /admin/blackout: lights out</text>
+<text x="638.0" y="434.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="normal" fill="#b9ad98" fill-opacity="1" text-anchor="start">a legitimate admin function, used by the wrong party</text>
+<rect x="40.0" y="496.0" width="340.0" height="150.0" rx="12" fill="#16120e" fill-opacity="1" stroke="#9ad7ff" stroke-width="1.6" /><rect x="40.0" y="496.0" width="340.0" height="150.0" rx="12" fill="#9ad7ff" fill-opacity="0.06" />
+<text x="58.0" y="524.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13" font-weight="bold" fill="#9ad7ff" fill-opacity="1" text-anchor="start">THE BEACON</text>
+<text x="58.0" y="550.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.4" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">10.10.44.77</text>
+<text x="58.0" y="569.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.4" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">-&gt;  203.0.113.66:8080</text>
+<text x="58.0" y="588.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.4" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">GET /checkin?id=1 ... id=6</text>
+<text x="58.0" y="607.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.4" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">five replies of 88 B, one of 130 B</text>
+<text x="58.0" y="626.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.4" font-weight="bold" fill="#b9ad98" fill-opacity="1" text-anchor="start">User-Agent: GET-Bandits/1.0</text>
+<line x1="382.0" y1="571.0" x2="466.0" y2="571.0" stroke="#9ad7ff" stroke-width="3" stroke-opacity="1" stroke-dasharray="7 5" stroke-linecap="round" marker-end="url(#ic)"/>
+<line x1="534.0" y1="571.0" x2="616.0" y2="571.0" stroke="#9ad7ff" stroke-width="3" stroke-opacity="1" stroke-dasharray="7 5" stroke-linecap="round" marker-end="url(#ic)"/>
+<rect x="620.0" y="496.0" width="340.0" height="150.0" rx="12" fill="#16120e" fill-opacity="1" stroke="#9ad7ff" stroke-width="1.6" /><rect x="620.0" y="496.0" width="340.0" height="150.0" rx="12" fill="#9ad7ff" fill-opacity="0.1" />
+<text x="638.0" y="526.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13" font-weight="bold" fill="#9ad7ff" fill-opacity="1" text-anchor="start">KEPT: THE C2 BEACON</text>
+<text x="638.0" y="558.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">six check-ins in 15 seconds</text>
+<text x="638.0" y="582.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="bold" fill="#ffd23f" fill-opacity="1" text-anchor="start">THM{gr1d_g03s_d4rk_1n_w4r3v1ll3}</text>
+<text x="638.0" y="624.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="normal" fill="#b9ad98" fill-opacity="1" text-anchor="start">the longer reply hides the flag</text>
+</g>
+</svg>

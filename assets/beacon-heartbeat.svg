@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" role="img" aria-label="A heartbeat trace with five equal beats and one taller beat for the reply that carries the flag, and the two reply bodies compared">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e0c0a"/><stop offset="1" stop-color="#26201a"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd23f" stop-opacity="0.55"/><stop offset="1" stop-color="#ffd23f" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.06"/></pattern>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#6e6556" fill-opacity="0.10"/><line x1="0" y1="0" x2="0" y2="8" stroke="#6e6556" stroke-width="3" stroke-opacity="0.45"/></pattern>
+<clipPath id="all"><rect width="1000" height="700" rx="18"/></clipPath>
+<marker id="gd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffd23f"/></marker>
+<marker id="rd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff4057"/></marker>
+<marker id="ic" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9ad7ff"/></marker>
+<marker id="sg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9fe8a3"/></marker>
+<marker id="cp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ee7b30"/></marker>
+<marker id="mu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b9ad98"/></marker>
+</defs>
+<g clip-path="url(#all)">
+<rect width="1000" height="700" fill="url(#bg)"/><rect width="1000" height="700" fill="url(#dots)"/>
+<text x="40.0" y="50.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="800" fill="#fff4d6" fill-opacity="1" text-anchor="start">THE BEACON IS A HEARTBEAT, AND ONE BEAT IS LONGER</text>
+<text x="40.0" y="76.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="normal" fill="#b9ad98" fill-opacity="1" text-anchor="start">six replies from 203.0.113.66, drawn by time and by size: five of 88 bytes and one of 130 bytes</text>
+<rect x="40.0" y="100.0" width="920.0" height="270.0" rx="14" fill="#0a0806" fill-opacity="1" stroke="#9ad7ff" stroke-width="1.6" />
+<line x1="116.6" y1="100.0" x2="116.6" y2="370.0" stroke="#ffffff" stroke-width="1" stroke-opacity="0.05" stroke-linecap="round" />
+<line x1="193.2" y1="100.0" x2="193.2" y2="370.0" stroke="#ffffff" stroke-width="1" stroke-opacity="0.05" stroke-linecap="round" />
+<line x1="269.8" y1="100.0" x2="269.8" y2="370.0" stroke="#ffffff" stroke-width="1" stroke-opacity="0.05" stroke-linecap="round" />
+<line x1="346.4" y1="100.0" x2="346.4" y2="370.0" stroke="#ffffff" stroke-width="1" stroke-opacity="0.05" stroke-linecap="round" />
+<line x1="423.0" y1="100.0" x2="423.0" y2="370.0" stroke="#ffffff" stroke-width="1" stroke-opacity="0.05" stroke-linecap="round" />
+<line x1="499.6" y1="100.0" x2="499.6" y2="370.0" stroke="#ffffff" stroke-width="1" stroke-opacity="0.05" stroke-linecap="round" />
+<line x1="576.2" y1="100.0" x2="576.2" y2="370.0" stroke="#ffffff" stroke-width="1" stroke-opacity="0.05" stroke-linecap="round" />
+<line x1="652.8" y1="100.0" x2="652.8" y2="370.0" stroke="#ffffff" stroke-width="1" stroke-opacity="0.05" stroke-linecap="round" />
+<line x1="729.4" y1="100.0" x2="729.4" y2="370.0" stroke="#ffffff" stroke-width="1" stroke-opacity="0.05" stroke-linecap="round" />
+<line x1="806.0" y1="100.0" x2="806.0" y2="370.0" stroke="#ffffff" stroke-width="1" stroke-opacity="0.05" stroke-linecap="round" />
+<line x1="882.6" y1="100.0" x2="882.6" y2="370.0" stroke="#ffffff" stroke-width="1" stroke-opacity="0.05" stroke-linecap="round" />
+<line x1="40.0" y1="154.0" x2="960.0" y2="154.0" stroke="#ffffff" stroke-width="1" stroke-opacity="0.05" stroke-linecap="round" />
+<line x1="40.0" y1="208.0" x2="960.0" y2="208.0" stroke="#ffffff" stroke-width="1" stroke-opacity="0.05" stroke-linecap="round" />
+<line x1="40.0" y1="262.0" x2="960.0" y2="262.0" stroke="#ffffff" stroke-width="1" stroke-opacity="0.05" stroke-linecap="round" />
+<line x1="40.0" y1="316.0" x2="960.0" y2="316.0" stroke="#ffffff" stroke-width="1" stroke-opacity="0.05" stroke-linecap="round" />
+<path d="M 40,330 L 60.0,330 L 69.0,330 L 76.0,228.5 L 84.0,344 L 94.0,330 L 221.9,330 L 230.9,330 L 237.9,228.5 L 245.9,344 L 255.9,330 L 437.7,330 L 446.7,330 L 453.7,228.5 L 461.7,344 L 471.7,330 L 546.0,330 L 555.0,330 L 562.0,228.5 L 570.0,344 L 580.0,330 L 654.4,330 L 663.4,330 L 670.4,228.5 L 678.4,344 L 688.4,330 L 870.2,330 L 879.2,330 L 886.2,180.0 L 894.2,344 L 904.2,330 L 960,330" fill="none" fill-opacity="1" stroke="#9ad7ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" ></path>
+<circle cx="886.2" cy="180.0" r="16.0" fill="url(#glow)" fill-opacity="1"/>
+<circle cx="886.2" cy="180.0" r="6.0" fill="#ffd23f" fill-opacity="1"/>
+<text x="76.0" y="360.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.8" font-weight="bold" fill="#b9ad98" fill-opacity="1" text-anchor="middle">id=1</text>
+<text x="76.0" y="128.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="bold" fill="#9ad7ff" fill-opacity="1" text-anchor="middle">88 B</text>
+<text x="76.0" y="144.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="9.6" font-weight="normal" fill="#6e6556" fill-opacity="1" text-anchor="middle">pkt 95</text>
+<text x="237.9" y="360.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.8" font-weight="bold" fill="#b9ad98" fill-opacity="1" text-anchor="middle">id=2</text>
+<text x="237.9" y="128.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="bold" fill="#9ad7ff" fill-opacity="1" text-anchor="middle">88 B</text>
+<text x="237.9" y="144.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="9.6" font-weight="normal" fill="#6e6556" fill-opacity="1" text-anchor="middle">pkt 108</text>
+<text x="453.7" y="360.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.8" font-weight="bold" fill="#b9ad98" fill-opacity="1" text-anchor="middle">id=3</text>
+<text x="453.7" y="128.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="bold" fill="#9ad7ff" fill-opacity="1" text-anchor="middle">88 B</text>
+<text x="453.7" y="144.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="9.6" font-weight="normal" fill="#6e6556" fill-opacity="1" text-anchor="middle">pkt 120</text>
+<text x="562.0" y="360.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.8" font-weight="bold" fill="#b9ad98" fill-opacity="1" text-anchor="middle">id=4</text>
+<text x="562.0" y="128.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="bold" fill="#9ad7ff" fill-opacity="1" text-anchor="middle">88 B</text>
+<text x="562.0" y="144.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="9.6" font-weight="normal" fill="#6e6556" fill-opacity="1" text-anchor="middle">pkt 132</text>
+<text x="670.4" y="360.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.8" font-weight="bold" fill="#b9ad98" fill-opacity="1" text-anchor="middle">id=5</text>
+<text x="670.4" y="128.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="bold" fill="#9ad7ff" fill-opacity="1" text-anchor="middle">88 B</text>
+<text x="670.4" y="144.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="9.6" font-weight="normal" fill="#6e6556" fill-opacity="1" text-anchor="middle">pkt 144</text>
+<text x="886.2" y="360.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.8" font-weight="bold" fill="#ffd23f" fill-opacity="1" text-anchor="middle">id=6</text>
+<text x="886.2" y="128.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="bold" fill="#ffd23f" fill-opacity="1" text-anchor="middle">130 B</text>
+<text x="886.2" y="144.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="9.6" font-weight="normal" fill="#6e6556" fill-opacity="1" text-anchor="middle">pkt 156</text>
+<text x="40.0" y="410.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="bold" fill="#fff4d6" fill-opacity="1" text-anchor="start">WHAT IS INSIDE THE REPLY (Content-Length is the number of characters in the body)</text>
+<text x="40.0" y="444.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="bold" fill="#b9ad98" fill-opacity="1" text-anchor="start">id=1 .. 5</text>
+<rect x="130.0" y="426.0" width="198.4" height="28.0" rx="6" fill="#9ad7ff" fill-opacity="0.18" />
+<rect x="130.0" y="426.0" width="198.4" height="28.0" rx="6" fill="none" fill-opacity="1" stroke="#9ad7ff" stroke-width="1.4" />
+<text x="229.2" y="446.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13" font-weight="bold" fill="#9ad7ff" fill-opacity="1" text-anchor="middle">{"status":"ack"}</text>
+<text x="342.4" y="446.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="normal" fill="#b9ad98" fill-opacity="1" text-anchor="start">16 characters</text>
+<text x="40.0" y="500.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="bold" fill="#ffd23f" fill-opacity="1" text-anchor="start">id=6</text>
+<rect x="130.0" y="482.0" width="111.6" height="28.0" rx="4" fill="#9ad7ff" fill-opacity="0.2" />
+<rect x="130.0" y="482.0" width="111.6" height="28.0" rx="4" fill="none" fill-opacity="1" stroke="#9ad7ff" stroke-width="1.3" />
+<text x="185.8" y="502.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11" font-weight="bold" fill="#9ad7ff" fill-opacity="1" text-anchor="middle">{"flag":"</text>
+<rect x="241.6" y="482.0" width="396.8" height="28.0" rx="4" fill="#ffd23f" fill-opacity="0.34" />
+<rect x="241.6" y="482.0" width="396.8" height="28.0" rx="4" fill="none" fill-opacity="1" stroke="#ffd23f" stroke-width="1.3" />
+<text x="440.0" y="502.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.3" font-weight="bold" fill="#ffd23f" fill-opacity="1" text-anchor="middle">THM{gr1d_g03s_d4rk_1n_w4r3v1ll3}</text>
+<rect x="638.4" y="482.0" width="24.8" height="28.0" rx="4" fill="#9ad7ff" fill-opacity="0.2" />
+<rect x="638.4" y="482.0" width="24.8" height="28.0" rx="4" fill="none" fill-opacity="1" stroke="#9ad7ff" stroke-width="1.3" />
+<rect x="663.2" y="482.0" width="173.6" height="28.0" rx="4" fill="#9ad7ff" fill-opacity="0.2" />
+<rect x="663.2" y="482.0" width="173.6" height="28.0" rx="4" fill="none" fill-opacity="1" stroke="#9ad7ff" stroke-width="1.3" />
+<text x="750.0" y="502.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11" font-weight="bold" fill="#9ad7ff" fill-opacity="1" text-anchor="middle">"status":"ack"</text>
+<rect x="836.8" y="482.0" width="12.4" height="28.0" rx="4" fill="#9ad7ff" fill-opacity="0.2" />
+<rect x="836.8" y="482.0" width="12.4" height="28.0" rx="4" fill="none" fill-opacity="1" stroke="#9ad7ff" stroke-width="1.3" />
+<text x="130.0" y="534.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="normal" fill="#b9ad98" fill-opacity="1" text-anchor="start">58 characters: 42 more than the plain acknowledgement, the same 42 bytes by which 130 B exceeds 88 B</text>
+<rect x="40.0" y="566.0" width="920.0" height="100.0" rx="12" fill="#16120e" fill-opacity="1" stroke="#ffd23f" stroke-width="1.5" />
+<text x="58.0" y="592.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="14" font-weight="bold" fill="#ffd23f" fill-opacity="1" text-anchor="start">ip.addr == 203.0.113.66 &amp;&amp; http.response</text>
+<text x="58.0" y="616.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12" font-weight="normal" fill="#fff4d6" fill-opacity="1" text-anchor="start">six rows, five of them the same 88 bytes: the one at 130 bytes is the reply worth opening</text>
+<text x="58.0" y="638.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12" font-weight="normal" fill="#b9ad98" fill-opacity="1" text-anchor="start">Follow HTTP Stream on packet 156 (tcp.stream 12): the flag rides next to the usual acknowledgement</text>
+</g>
+</svg>
